@@ -1,0 +1,23 @@
+@'
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated QR codes
+generated_qr/
+
+# Database files (local/generated data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+'@ | Set-Content -Encoding utf8 .gitignore
